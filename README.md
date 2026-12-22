@@ -1,13 +1,4 @@
-# Grocery Manager — TP 01
-
-Décompresser le ZIP dans un dossier accessible en écriture. Ouvrir un terminal
-dans le dossier contenant main.py. Avec Python 3.10 ou plus récent, exécuter
-
-    python -m pip install -r requirements.txt
-    python main.py
-
-Sous Windows, la commande py peut remplacer python. ReportLab sert uniquement
-à la création du PDF. SQLite est inclus dans Python.
+# gestion-superette — TP 01
 
 ## Démonstration
 
@@ -35,11 +26,6 @@ retrouvent leurs valeurs initiales au lancement. La facture pédagogique utilise
 les prix et réductions enregistrés lors de la vente. Elle ne recalcule rien.
 Les libellés français sont pris en charge par la police standard du PDF.
 
-## Vérification
-
-    python -m unittest discover -s tests -t .
-
-Les tests utilisent des dossiers temporaires. Les diagrammes sont dans docs/.
 
 ## Réapprovisionnement
 
